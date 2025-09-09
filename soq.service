@@ -1,0 +1,11 @@
+[Unit]
+Description=System Operational Quality Early Mode Checker
+DefaultDependencies=no
+Before=basic.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/sbin/soq-service
+
+[Install]
+WantedBy=basic.target

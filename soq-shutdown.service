@@ -1,0 +1,12 @@
+[Unit]
+Description=System Operational Quality Clean Shut Down Marker
+DefaultDependencies=no
+Before=shutdown.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/sbin/soq-shutdown.sh
+RemainAfterExit=true
+
+[Install]
+WantedBy=shutdown.target
